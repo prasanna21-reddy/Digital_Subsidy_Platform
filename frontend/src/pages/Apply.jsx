@@ -527,7 +527,7 @@ const Apply = () => {
         <button
           type="submit"
           className="btn-brand"
-          style={{ width: '100%', justifyContent: 'center', padding: '1rem', fontWeight: 700, fontSize: '1rem', borderRadius: '12px' }}
+          style={{ width: '100%', justifyContent: 'center', padding: '0.85rem', fontSize: '1rem' }}
           disabled={isSubmitting}
         >
           {isSubmitting ? 'Submitting Application...' : 'Submit Application'} <FaArrowRight style={{ marginLeft: 8 }} />

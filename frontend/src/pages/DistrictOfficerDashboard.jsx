@@ -141,8 +141,8 @@ const ReviewModal = ({ app, onClose }) => {
                                     <button
                                         onClick={() => handle('Approve')}
                                         disabled={submitting}
-                                        className="btn-brand"
-                                        style={{ flex: 1, justifyContent: 'center', background: 'linear-gradient(135deg,#22c55e,#16a34a)', borderColor: '#22c55e' }}
+                                        className="btn-emerald"
+                                        style={{ flex: 1, justifyContent: 'center' }}
                                     >
                                         <FaCheckCircle /> Approve & Forward to Finance
                                     </button>
@@ -150,15 +150,15 @@ const ReviewModal = ({ app, onClose }) => {
                                         onClick={() => handle('Request Correction')}
                                         disabled={submitting}
                                         className="btn-outline"
-                                        style={{ flex: 1, justifyContent: 'center', color: '#7c3aed', borderColor: '#c4b5fd' }}
+                                        style={{ flex: 1, justifyContent: 'center', color: '#6d28d9', borderColor: '#ddd6fe' }}
                                     >
                                         <FaHistory /> Request Correction
                                     </button>
                                     <button
                                         onClick={() => handle('Reject')}
                                         disabled={submitting}
-                                        className="btn-brand"
-                                        style={{ flex: 1, justifyContent: 'center', background: 'linear-gradient(135deg,#fb7185,#e11d48)', borderColor: '#fb7185' }}
+                                        className="btn-danger"
+                                        style={{ flex: 1, justifyContent: 'center' }}
                                     >
                                         <FaTimes /> Reject
                                     </button>

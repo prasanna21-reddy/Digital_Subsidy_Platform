@@ -222,14 +222,14 @@ const AdminDashboard = () => {
                       <button
                         onClick={() => handleOpenEdit(s)}
                         title="Edit Scheme"
-                        style={{ background: 'none', border: 'none', color: '#38bdf8', cursor: 'pointer', marginRight: 10, fontSize: '1rem' }}
+                        style={{ background: 'none', border: 'none', color: '#1e40af', cursor: 'pointer', marginRight: 10, fontSize: '1rem' }}
                       >
                         <FaEdit />
                       </button>
                       <button
                         onClick={() => handleDeleteScheme(s)}
                         title="Delete Scheme"
-                        style={{ background: 'none', border: 'none', color: '#fb7185', cursor: 'pointer', fontSize: '1rem' }}
+                        style={{ background: 'none', border: 'none', color: '#b91c1c', cursor: 'pointer', fontSize: '1rem' }}
                       >
                         <FaTrash />
                       </button>
@@ -294,7 +294,7 @@ const AdminDashboard = () => {
               <textarea className="form-control" rows="2" value={editDescription} onChange={e => setEditDescription(e.target.value)} /></div>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'flex-end', marginTop: '1.5rem' }}>
               <button type="button" onClick={() => { setShowEditModal(false); setEditScheme(null); }} className="btn-outline">Cancel</button>
-              <button type="submit" className="btn-brand" style={{ background: 'linear-gradient(135deg,#38bdf8,#0284c7)', borderColor: '#38bdf8' }}>
+              <button type="submit" className="btn-brand">
                 Update Scheme
               </button>
             </div>

@@ -178,7 +178,7 @@ const Schemes = () => {
                 <button onClick={() => handleEdit(scheme)} className="btn-outline" style={{ flex: 1, justifyContent: 'center' }}>
                   <FaEdit /> Edit
                 </button>
-                <button onClick={() => handleDelete(scheme.id, scheme.name)} className="btn-brand" style={{ background: 'linear-gradient(135deg, #fb7185 0%, #e11d48 100%)', borderColor: '#fb7185', flex: 1, justifyContent: 'center' }}>
+                <button onClick={() => handleDelete(scheme.id, scheme.name)} className="btn-danger" style={{ flex: 1, justifyContent: 'center' }}>
                   <FaTrash /> Delete
                 </button>
               </div>
@@ -272,7 +272,7 @@ const Schemes = () => {
 
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'flex-end', marginTop: '1.5rem' }}>
               <button type="button" onClick={() => { setShowEditModal(false); setEditScheme(null); }} className="btn-outline">Cancel</button>
-              <button type="submit" className="btn-brand" style={{ background: 'linear-gradient(135deg,#38bdf8,#0284c7)', borderColor: '#38bdf8' }}>Update Scheme</button>
+              <button type="submit" className="btn-brand">Update Scheme</button>
             </div>
           </form>
         </div>

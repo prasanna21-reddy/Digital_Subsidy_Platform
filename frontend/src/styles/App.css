@@ -1,43 +1,123 @@
 /* App.css - Pure White Background & Light Blue Theme */
 
-/* Light Blue Buttons */
-.btn-brand, .btn-primary, .btn-emerald, .btn-yellow {
-  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%);
+/* Institutional Portal Buttons */
+.btn-brand, .btn-primary {
+  background: #1e40af;
   color: #ffffff;
-  font-weight: 700;
-  padding: 0.75rem 1.5rem;
-  border-radius: var(--radius-md);
-  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.3);
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: 0.95rem;
-  border: 1px solid #38bdf8;
+  font-size: 0.92rem;
+  border: 1px solid #1e3a8a;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.btn-brand:hover, .btn-primary:hover, .btn-emerald:hover, .btn-yellow:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(56, 189, 248, 0.45);
-  background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+.btn-brand:hover, .btn-primary:hover {
+  background: #1e3a8a;
+  border-color: #172554;
   color: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.14);
+}
+
+.btn-emerald {
+  background: #15803d;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  border: 1px solid #166534;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-emerald:hover {
+  background: #166534;
+  border-color: #14532d;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.14);
+}
+
+.btn-yellow {
+  background: #b45309;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  border: 1px solid #92400e;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-yellow:hover {
+  background: #92400e;
+  border-color: #78350f;
+  color: #ffffff;
+}
+
+.btn-danger {
+  background: #b91c1c;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  border: 1px solid #991b1b;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-danger:hover {
+  background: #991b1b;
+  border-color: #7f1d1d;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.14);
 }
 
 .btn-outline, .btn-secondary {
-  background: #f0f9ff;
-  color: #0284c7;
-  border: 1px solid #bae6fd;
-  padding: 0.75rem 1.5rem;
-  border-radius: var(--radius-md);
-  font-weight: 700;
+  background: #ffffff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  padding: 0.65rem 1.35rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .btn-outline:hover, .btn-secondary:hover {
-  border-color: #38bdf8;
-  color: #0369a1;
-  background: #e0f2fe;
+  border-color: #94a3b8;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+.btn-brand:disabled,
+.btn-primary:disabled,
+.btn-emerald:disabled,
+.btn-yellow:disabled,
+.btn-danger:disabled,
+.btn-outline:disabled,
+.btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 /* Header & Hero Section */

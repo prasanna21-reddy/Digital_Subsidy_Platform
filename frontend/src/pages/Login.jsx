@@ -229,10 +229,8 @@ const Login = () => {
                         {/* Submit */}
                         <button type="submit" className="btn-brand" disabled={isLoading}
                             style={{
-                                width: '100%', justifyContent: 'center', padding: '0.85rem',
-                                fontSize: '1rem', fontWeight: 700,
-                                background: 'linear-gradient(135deg,#38bdf8 0%,#60a5fa 100%)',
-                                color: '#ffffff',
+                                width: '100%', justifyContent: 'center', padding: '0.8rem',
+                                fontSize: '0.98rem',
                             }}>
                             <FaSignInAlt /> {isLoading ? 'Authenticating...' : 'Sign In'}
                         </button>
@@ -395,8 +393,6 @@ const Login = () => {
                                 <button type="submit" className="btn-brand" disabled={fpLoading}
                                     style={{
                                         flex: 2, justifyContent: 'center',
-                                        background: 'linear-gradient(135deg,#38bdf8 0%,#60a5fa 100%)',
-                                        opacity: fpLoading ? 0.7 : 1,
                                     }}>
                                     {fpLoading ? 'Updating...' : 'Confirm New Password'}
                                 </button>

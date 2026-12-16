@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { FaLandmark, FaUserCircle, FaSignOutAlt, FaPlusCircle, FaListAlt, FaUserCheck, FaUserShield } from 'react-icons/fa';
 import { authService } from '../services/authService';
+import '../styles/Navbar.css';
 
 const Navbar = () => {
   const navigate = useNavigate();
@@ -39,7 +40,7 @@ const Navbar = () => {
 
         {/* Brand Logo */}
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none' }}>
-          <div style={{ width: '42px', height: '42px', borderRadius: '10px', background: 'linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: '1.25rem', boxShadow: '0 4px 12px rgba(56, 189, 248, 0.3)' }}>
+          <div style={{ width: '42px', height: '42px', borderRadius: '8px', background: '#1e40af', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: '1.25rem' }}>
             <FaLandmark />
           </div>
           <div>
@@ -78,8 +79,7 @@ const Navbar = () => {
               {/* User Entry Button */}
               <Link
                 to="/login"
-                className="btn-brand"
-                style={{ padding: '0.55rem 1.25rem', fontSize: '0.88rem', textDecoration: 'none', background: 'linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%)', color: '#ffffff' }}
+                className="nav-user-login-btn"
               >
                 <FaUserCheck /> User Login
               </Link>
@@ -88,7 +88,7 @@ const Navbar = () => {
               <Link
                 to="/officer-login"
                 className="btn-outline"
-                style={{ padding: '0.55rem 1.25rem', fontSize: '0.88rem', textDecoration: 'none', background: '#f0fdf4', color: '#15803d', borderColor: '#bbf7d0' }}
+                style={{ padding: '0.55rem 1.25rem', fontSize: '0.88rem', textDecoration: 'none', background: '#ffffff', color: '#166534', borderColor: '#bbf7d0', whiteSpace: 'nowrap' }}
               >
                 <FaUserShield /> Officer Portal
               </Link>

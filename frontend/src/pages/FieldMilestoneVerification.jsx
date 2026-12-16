@@ -138,13 +138,13 @@ const MilestoneModal = ({ item, onClose, onUpdate }) => {
                             <textarea className="form-control" rows="3" placeholder="Enter remarks after reviewing the submitted proof..." value={remarks} onChange={e => setRemarks(e.target.value)} />
                         </div>
                         <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-                            <button onClick={() => handle('Verify')} className="btn-brand" style={{ flex: 1, justifyContent: 'center', background: 'linear-gradient(135deg,#22c55e,#16a34a)', borderColor: '#22c55e' }}>
+                            <button onClick={() => handle('Verify')} className="btn-emerald" style={{ flex: 1, justifyContent: 'center' }}>
                                 <FaCheckCircle /> Verify & Forward
                             </button>
-                            <button onClick={() => handle('Re-verification')} className="btn-outline" style={{ flex: 1, justifyContent: 'center', color: '#d97706', borderColor: '#fcd34d' }}>
+                            <button onClick={() => handle('Re-verification')} className="btn-outline" style={{ flex: 1, justifyContent: 'center', color: '#b45309', borderColor: '#fcd34d' }}>
                                 <FaHistory /> Request Re-verification
                             </button>
-                            <button onClick={() => handle('Reject')} className="btn-brand" style={{ flex: 1, justifyContent: 'center', background: 'linear-gradient(135deg,#fb7185,#e11d48)', borderColor: '#fb7185' }}>
+                            <button onClick={() => handle('Reject')} className="btn-danger" style={{ flex: 1, justifyContent: 'center' }}>
                                 <FaTimes /> Reject
                             </button>
                         </div>

@@ -289,11 +289,8 @@ const Register = () => {
                 width: '100%',
                 justifyContent: 'center',
                 marginTop: '2rem',
-                padding: '0.9rem',
-                fontSize: '1.05rem',
-                fontWeight: 700,
-                background: 'linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%)',
-                color: '#ffffff'
+                padding: '0.85rem',
+                fontSize: '1rem',
               }}
               disabled={isLoading}
             >

@@ -192,12 +192,12 @@ const UtilizationReport = () => {
       </div>
 
       {/* ── Tab Switcher ── */}
-      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem', background: '#fff', border: '1px solid #e2e8f0', borderRadius: 12, padding: '0.4rem', width: 'fit-content' }}>
-        <button onClick={() => { setActiveTab('submit'); setSubmitSuccess(false); }} style={{ display: 'flex', alignItems: 'center', gap: 7, padding: '0.55rem 1.25rem', border: 'none', borderRadius: 9, cursor: 'pointer', fontWeight: 700, fontSize: '0.9rem', transition: 'all 0.2s', background: activeTab === 'submit' ? 'linear-gradient(135deg,#6366f1,#4f46e5)' : 'transparent', color: activeTab === 'submit' ? '#fff' : '#64748b' }}>
+      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem', background: '#fff', border: '1px solid #e2e8f0', borderRadius: 8, padding: '0.35rem', width: 'fit-content' }}>
+        <button onClick={() => { setActiveTab('submit'); setSubmitSuccess(false); }} style={{ display: 'flex', alignItems: 'center', gap: 7, padding: '0.55rem 1.25rem', border: 'none', borderRadius: 6, cursor: 'pointer', fontWeight: 600, fontSize: '0.9rem', transition: 'background-color 0.15s ease', background: activeTab === 'submit' ? '#1e40af' : 'transparent', color: activeTab === 'submit' ? '#fff' : '#475569' }}>
           <FaPlusCircle /> Submit New Report
         </button>
-        <button onClick={() => setActiveTab('history')} style={{ display: 'flex', alignItems: 'center', gap: 7, padding: '0.55rem 1.25rem', border: 'none', borderRadius: 9, cursor: 'pointer', fontWeight: 700, fontSize: '0.9rem', transition: 'all 0.2s', background: activeTab === 'history' ? 'linear-gradient(135deg,#6366f1,#4f46e5)' : 'transparent', color: activeTab === 'history' ? '#fff' : '#64748b' }}>
-          <FaListAlt /> My Submitted Reports {reports.length > 0 && <span style={{ background: 'rgba(255,255,255,0.25)', borderRadius: 10, padding: '1px 7px', fontSize: '0.78rem' }}>{reports.length}</span>}
+        <button onClick={() => setActiveTab('history')} style={{ display: 'flex', alignItems: 'center', gap: 7, padding: '0.55rem 1.25rem', border: 'none', borderRadius: 6, cursor: 'pointer', fontWeight: 600, fontSize: '0.9rem', transition: 'background-color 0.15s ease', background: activeTab === 'history' ? '#1e40af' : 'transparent', color: activeTab === 'history' ? '#fff' : '#475569' }}>
+          <FaListAlt /> My Submitted Reports {reports.length > 0 && <span style={{ background: activeTab === 'history' ? 'rgba(255,255,255,0.2)' : '#e2e8f0', color: activeTab === 'history' ? '#fff' : '#334155', borderRadius: 10, padding: '1px 7px', fontSize: '0.78rem' }}>{reports.length}</span>}
         </button>
       </div>
 
@@ -346,7 +346,7 @@ const UtilizationReport = () => {
                 </label>
                 {errors.confirmed && <span style={{ ...err, display: 'block', marginBottom: 10 }}>{errors.confirmed}</span>}
 
-                <button type="submit" disabled={submitting} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, width: '100%', padding: '0.85rem', background: 'linear-gradient(135deg,#6366f1,#4f46e5)', color: '#fff', border: 'none', borderRadius: 12, fontSize: '1rem', fontWeight: 700, cursor: submitting ? 'wait' : 'pointer', boxShadow: '0 4px 14px rgba(99,102,241,0.35)', opacity: submitting ? 0.75 : 1 }}>
+                <button type="submit" disabled={submitting} className="btn-brand" style={{ justifyContent: 'center', width: '100%', padding: '0.85rem', fontSize: '0.98rem', cursor: submitting ? 'wait' : 'pointer' }}>
                   {submitting ? 'Submitting…' : <><FaCheckCircle /> Submit Utilization Report</>}
                 </button>
               </div>
@@ -366,7 +366,7 @@ const UtilizationReport = () => {
               <FaFolderOpen style={{ fontSize: '3rem', color: '#cbd5e1', marginBottom: '1rem' }} />
               <h3 style={{ color: '#0f172a', fontWeight: 700, marginBottom: '0.5rem' }}>No Reports Submitted Yet</h3>
               <p style={{ color: '#64748b', fontSize: '0.9rem', marginBottom: '1.5rem' }}>Once you submit a utilization report, it will appear here grouped by scheme and application.</p>
-              <button onClick={() => setActiveTab('submit')} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '0.65rem 1.5rem', background: 'linear-gradient(135deg,#6366f1,#4f46e5)', color: '#fff', border: 'none', borderRadius: 10, fontWeight: 700, cursor: 'pointer' }}>
+              <button onClick={() => setActiveTab('submit')} className="btn-brand">
                 <FaPlusCircle /> Submit Your First Report
               </button>
             </div>
@@ -456,7 +456,8 @@ const UtilizationReport = () => {
                                 </div>
                                 <button
                                   onClick={e => { e.stopPropagation(); setDocModal(r.document); }}
-                                  style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '0.45rem 1rem', background: '#ede9fe', color: '#6366f1', border: '1px solid #c4b5fd', borderRadius: 8, fontWeight: 700, fontSize: '0.82rem', cursor: 'pointer' }}
+                                  className="btn-outline"
+                                  style={{ padding: '0.4rem 0.9rem', fontSize: '0.82rem', color: '#1e40af', borderColor: '#bfdbfe' }}
                                 >
                                   <FaEye /> View Document
                                 </button>
@@ -505,7 +506,7 @@ const UtilizationReport = () => {
               )}
             </div>
             <div style={{ padding: '0.75rem 1.5rem', borderTop: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'flex-end' }}>
-              <button onClick={() => setDocModal(null)} style={{ padding: '0.5rem 1.25rem', background: '#6366f1', color: '#fff', border: 'none', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Close</button>
+              <button onClick={() => setDocModal(null)} className="btn-brand" style={{ padding: '0.5rem 1.25rem' }}>Close</button>
             </div>
           </div>
         </div>

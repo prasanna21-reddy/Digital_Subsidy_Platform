@@ -196,11 +196,11 @@ const PaymentModal = ({ payment, onClose, onRelease }) => {
             <button
               onClick={handleRelease}
               disabled={releasing}
+              className="btn-emerald"
               style={{
-                width: '100%', padding: '0.85rem', border: 'none', borderRadius: 10, cursor: releasing ? 'not-allowed' : 'pointer',
-                background: releasing ? '#94a3b8' : 'linear-gradient(135deg,#22c55e,#16a34a)',
-                color: '#fff', fontWeight: 800, fontSize: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10,
-                transition: 'all 0.2s', boxShadow: releasing ? 'none' : '0 4px 14px rgba(22,163,74,0.35)'
+                width: '100%', padding: '0.8rem',
+                fontSize: '0.98rem', justifyContent: 'center', gap: 10,
+                ...(releasing ? { background: '#94a3b8', borderColor: '#64748b' } : {})
               }}
             >
               {releasing ? (

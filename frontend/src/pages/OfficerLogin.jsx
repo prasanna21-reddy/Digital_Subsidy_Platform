@@ -220,14 +220,12 @@ const OfficerLogin = () => {
                         {/* Submit */}
                         <button
                             type="submit"
-                            className="btn-brand"
+                            className="btn-emerald"
                             disabled={isLoading}
                             style={{
                                 width: '100%', justifyContent: 'center',
-                                padding: '0.85rem',
-                                fontSize: '1rem', fontWeight: 700,
-                                background: 'linear-gradient(135deg,#10b981 0%,#059669 100%)',
-                                color: '#ffffff',
+                                padding: '0.8rem',
+                                fontSize: '0.98rem',
                             }}
                         >
                             <FaSignInAlt /> {isLoading ? 'Processing...' : (isForgotPassword ? 'Reset Password' : 'Secure Sign In')}

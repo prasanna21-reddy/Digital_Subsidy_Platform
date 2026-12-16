@@ -107,7 +107,7 @@ const Sidebar = () => {
         <button
           onClick={handleLogout}
           className="btn-outline"
-          style={{ width: '100%', justifyContent: 'center', color: '#fb7185', borderColor: 'rgba(244, 63, 94, 0.2)', fontSize: '0.88rem' }}
+          style={{ width: '100%', justifyContent: 'center', color: '#b91c1c', borderColor: '#fecaca', fontSize: '0.88rem' }}
         >
           <FaSignOutAlt /> Logout
         </button>

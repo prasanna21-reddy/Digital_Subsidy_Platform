@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import {
-  FaShieldAlt, FaArrowRight, FaCalculator
+  FaShieldAlt, FaArrowRight
 } from 'react-icons/fa';
 
 const Home = () => {
@@ -21,10 +21,10 @@ const Home = () => {
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Link to="/login" className="btn-brand" style={{ padding: '0.85rem 2rem', fontSize: '1.05rem', textDecoration: 'none' }}>
+          <Link to="/login" className="btn-brand" style={{ padding: '0.75rem 1.75rem', fontSize: '0.98rem', textDecoration: 'none' }}>
             Apply for Subsidy <FaArrowRight />
           </Link>
-          <Link to="/login" className="btn-outline" style={{ padding: '0.85rem 2rem', fontSize: '1.05rem', textDecoration: 'none' }}>
+          <Link to="/login" className="btn-outline" style={{ padding: '0.75rem 1.75rem', fontSize: '0.98rem', textDecoration: 'none' }}>
             Track Application Status
           </Link>
         </div>
@@ -43,15 +43,15 @@ const Home = () => {
             <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#eff6ff', color: '#2563eb', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, marginBottom: '1rem' }}>
               1
             </div>
-            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>1. Citizen Submission</h4>
+            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>Citizen Submission</h4>
             <p style={{ fontSize: '0.88rem', color: '#475569' }}>Fill online application form, select target scheme, and input identity & income attributes.</p>
           </div>
 
           <div style={{ background: '#fffbeb', padding: '1.5rem', borderRadius: 'var(--radius-lg)', border: '1px solid #fef08a' }}>
             <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#fefce8', color: '#ca8a04', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, marginBottom: '1rem' }}>
-              <FaCalculator />
+              2
             </div>
-            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>2. Automated Scoring</h4>
+            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>Automated Scoring</h4>
             <p style={{ fontSize: '0.88rem', color: '#475569' }}>System computes an automated eligibility score out of 100 based on Income, Category, and Documents.</p>
           </div>
 
@@ -59,7 +59,7 @@ const Home = () => {
             <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#faf5ff', color: '#7e22ce', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, marginBottom: '1rem' }}>
               3
             </div>
-            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>3. 3-Officer Review</h4>
+            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>3-Officer Review</h4>
             <p style={{ fontSize: '0.88rem', color: '#475569' }}>Field Officer ground-check → District Officer scrutiny → Finance Officer final approval.</p>
           </div>
 
@@ -67,7 +67,7 @@ const Home = () => {
             <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#d1fae5', color: '#047857', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, marginBottom: '1rem' }}>
               4
             </div>
-            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>4. Bank Disbursement</h4>
+            <h4 style={{ fontSize: '1.1rem', color: '#0f172a', marginBottom: '0.5rem' }}>Bank Disbursement</h4>
             <p style={{ fontSize: '0.88rem', color: '#475569' }}>Direct credit to beneficiary bank account with instant transaction reference tracking number.</p>
           </div>
 
